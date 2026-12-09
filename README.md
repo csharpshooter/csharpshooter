@@ -26,23 +26,3 @@ Here are some ideas to get you started:
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=csharpshooter&layout=compact&hide=shell)](https://github.com/csharpshooter/github-readme-stats)
 
-<a href="https://github.com/csharpshooter/EVA">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=EVA" />
-</a>
-
-<a href="https://github.com/csharpshooter/EMLO">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=EMLO" />
-</a>
-
-<a href="https://github.com/csharpshooter/MobileNetA2">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=MobileNetA2" />
-</a>
-<a href="https://github.com/csharpshooter/DeepLearning">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=DeepLearning" />
-</a>
-<a href="https://github.com/gdeotale/E4P2">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=E4P2" />
-</a>
-<a href="https://github.com/csharpshooter/EIP">
-  <img align="center" src="https://github-readme-stats-flax-alpha.vercel.app/api/pin/?username=csharpshooter&repo=EIP" />
-</a>
