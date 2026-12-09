@@ -24,5 +24,3 @@ Here are some ideas to get you started:
 
 [![Abhijit's github stats](https://github-readme-stats-flax-alpha.vercel.app/api?username=csharpshooter&hide=prs,stars,issues&count_private=true&show_icons=true&theme=graywhite )](https://github.com/csharpshooter/github-readme-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=csharpshooter&layout=compact&hide=shell)](https://github.com/csharpshooter/github-readme-stats)
-
